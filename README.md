@@ -17,7 +17,7 @@ This project was completed as part of the **CodeAlpha Data Analytics Internship*
 - Python
 - Pandas
 - Matplotlib
-- Jupyter Notebook / Python IDLE
+- Python IDLE
 
 ## Dataset
 The dataset contains student performance information, including:
