@@ -1,4 +1,4 @@
-# CodeAlpha Student Performance EDA
+codealpha_tasks
 
 ## Project Overview
 This project focuses on Exploratory Data Analysis (EDA) of student performance data. The goal is to analyze students' scores in Mathematics, Reading, and Writing and identify patterns and relationships between academic performance and different factors.
